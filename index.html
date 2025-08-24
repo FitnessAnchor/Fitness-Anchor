@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Fat-Loss Blueprint</title>
+  <meta name="description" content="Get your AI-personalized workout & meal plan in 60 seconds. Western-friendly foods, quick workouts, real accountability." />
+  <style>
+    :root { --brand:#ff416c; --ink:#222; --muted:#666; --bg:#fff; --card:#f9f9f9; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.6; }
+    header {
+      background: linear-gradient(135deg, #ff4b2b, var(--brand));
+      color: #fff; padding: 64px 20px; text-align: center;
+    }
+    header h1 { font-size: clamp(1.9rem, 3.8vw, 2.8rem); margin: 0 0 10px; }
+    header p { font-size: clamp(1rem, 2.6vw, 1.2rem); margin: 0; }
+    .btn {
+      display: inline-block; background: #fff; color: var(--brand);
+      padding: 12px 22px; margin-top: 20px; text-decoration: none; font-weight: bold;
+      border-radius: 8px; transition: 0.25s; border: 0;
+    }
+    .btn:hover { transform: translateY(-1px); background:#ffe4ec; }
+    section { padding: 40px 20px; max-width: 960px; margin: auto; }
+    section h2 { text-align: center; margin: 0 0 18px; color: var(--brand); font-size: clamp(1.4rem, 3vw, 1.8rem); }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(250px,1fr)); gap: 18px;
+    }
+    .card {
+      background: var(--card); padding: 20px; border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,.06);
+    }
+    .muted { color: var(--muted); }
+    form .field {
+      width:100%; padding:12px; margin:8px 0; border:1px solid #ddd; border-radius: 6px; font-size: 1rem;
+    }
+    form .submit {
+      width:100%; padding:14px; background: var(--brand); color:#fff; border:none; border-radius:8px; font-size:1rem; font-weight:700;
+    }
+    footer { background:#111; color:#bbb; text-align:center; padding: 22px; }
+    footer a { color: var(--brand); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <!-- Hero -->
+  <header>
+    <h1>Lose Fat Without Quitting Your Favorite Foods</h1>
+    <p>Get your AI-personalized workout & meal plan in 60 seconds. Free 14-Day Fat-Loss Blueprint included.</p>
+    <a href="#signup" class="btn">Get My Free 14-Day AI Blueprint</a>
+  </header>
+
+  <!-- Benefits -->
+  <section aria-labelledby="why">
+    <h2 id="why">Why This Works</h2>
+    <div class="grid">
+      <div class="card">✅ Meals built with everyday Western foods (oats, Greek yogurt, chicken, salmon, rice, pasta, potatoes, veggies).</div>
+      <div class="card">✅ Workouts for busy people: 2–3 days/week, 45 minutes max, home or gym.</div>
+      <div class="card">✅ Daily accountability via WhatsApp community & weekly check-ins.</div>
+    </div>
+  </section>
+
+  <!-- Social Proof -->
+  <section aria-labelledby="results">
+    <h2 id="results">Real Results</h2>
+    <div class="grid">
+      <div class="card">“I lost 12 lbs in 6 weeks while still enjoying pizza Fridays.”</div>
+      <div class="card">“The AI plan gave me structure without cutting carbs.”</div>
+      <div class="card">“I finally stuck to a plan longer than 2 weeks.”</div>
+    </div>
+  </section>
+
+  <!-- How it Works -->
+  <section aria-labelledby="how">
+    <h2 id="how">How It Works</h2>
+    <div class="grid">
+      <div class="card"><strong>Step 1:</strong> Enter your details → AI sets your calories & protein.</div>
+      <div class="card"><strong>Step 2:</strong> Get a 7-day meal + workout plan (built around Western staples).</div>
+      <div class="card"><strong>Step 3:</strong> Join our WhatsApp group for daily tips and accountability.</div>
+    </div>
+  </section>
+
+  <!-- What you'll eat -->
+  <section aria-labelledby="menu">
+    <h2 id="menu">What You’ll Eat (Examples)</h2>
+    <div class="grid">
+      <div class="card"><strong>Breakfasts:</strong> oats & berries; Greek yogurt parfait; scrambled eggs & avocado toast; cottage cheese & fruit.</div>
+      <div class="card"><strong>Lunch/Dinner:</strong> grilled chicken & rice; salmon & roasted potatoes; lean beef & pasta; turkey wrap & salad.</div>
+      <div class="card"><strong>Snacks:</strong> protein shake; almonds; hummus & veggies; string cheese; apple & peanut butter.</div>
+    </div>
+  </section>
+
+  <!-- Signup -->
+  <section id="signup" aria-labelledby="start">
+    <h2 id="start">Get Started Free</h2>
+    <p class="muted" style="text-align:center">Enter your email to get the free 14-Day AI Fat-Loss Blueprint + access to the AI Coach.</p>
+    <form style="max-width:420px;margin:auto" action="https://formspree.io/f/mdklnerj" method="POST">
+      <input class="field" type="email" name="email" placeholder="Your email" required />
+      <input class="field" type="text" name="name" placeholder="Your name (optional)" />
+      <button class="submit" type="submit">Send My Free Plan</button>
+      <input type="hidden" name="_redirect" value="thankyou.html" />
+    </form>
+    <p class="muted" style="text-align:center;margin-top:10px">We’ll also send a WhatsApp invite for daily tips.</p>
+  </section>
+
+  <footer>
+    <p>© 2025 AI Fat-Loss Coach | <a href="privacy.html">Privacy Policy</a></p>
+  </footer>
+</body>
+</html>
